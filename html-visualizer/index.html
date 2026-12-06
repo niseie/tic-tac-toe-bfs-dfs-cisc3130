@@ -4,9 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
-    <title>Document</title>
+    <title>TicTacToe(Yanalis)</title>
   </head>
   <body>
+        <h1>Tic Tac Toe</h1>
+    <p id="status">Press start to play</p>
+
     <table class="board">
       <tr>
         <td class="00"></td>
@@ -24,8 +27,21 @@
         <td class="22"></td>
       </tr>
     </table>
-    <button class="strbtn">start</button>
-    <button>Restart</button>
+
+    <div class="controls">
+      <button class="strbtn">Start</button>
+      <button class="rstbtn">Restart</button>
+    </div>
+
+    <div class="controls">
+      <button class="bfsbtn">Run BFS</button>
+      <button class="dfsbtn">Run DFS</button>
+    </div>
+    <p id="searchResult"></p>
+
+    <p id="scoreboard">X: 0 | O: 0 | Draws: 0</p>
+    <button class="resetscores">Reset Scores</button>
+
     <script type="module" src="index.js"></script>
   </body>
 </html>
